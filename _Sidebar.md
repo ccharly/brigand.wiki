@@ -1,1 +1,1 @@
-[[https://github.com/edouarda/brigand/wiki]]
+[Home](https://github.com/edouarda/brigand/wiki)
