@@ -43,7 +43,7 @@ brigand::as_variant<my_list>::type my_variant;
 
 One more thing, brigand also comes up with maps:
 
-```
+```cpp
 using my_map = brigand::map<
     brigand::pair<bool, char>, 
     brigand::pair<int, bool>>;
