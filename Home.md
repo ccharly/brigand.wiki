@@ -1,14 +1,125 @@
 # What's Brigand ?
 
-Based on Eric Niebler's Tiny Metaprogramming Library and Peter Dimov's Simple C++11 metaprogramming articles, Brigand is a lightweight, features-centric metaprogramming library for C++11/14.
-
-Because we don't need everything Boost.MPL has and want faster compilation speed!
+Brigand is a light-weight, fully fonctional, instant-compile time C++ 11 meta-programming library.
 
 # Objectives
 
-todo 
+ * Simple, focused and powerful
+ * Support a wide range of compilers and platforms, including the two latest release of Visual Studio
+ * Instant-compilation, no more excuse for getting an espresso!
 
-# Contents
+# Primer
 
-todo 
+It all starts with a list:
 
+```cpp
+using my_list = brigand::list<char, int>;
+```
+
+Let's append a type to that list:
+
+```cpp
+using new_list = brigand::push_back<my_list, bool>;
+```
+
+>Note that in meta-programming every operation creates a new, different type. You cannot write something like
+>
+>```cpp
+>using my_list = brigand::push_back<my_list, bool>;
+>```
+
+Because the type resulting from the push back is *different* (and incompatible) with the type before the push back.
+
+You can get the size of the list
+
+```cpp
+static const std::size_t v = brigand::size<my_list>::value;
+```
+What is more interesting is that you can apply algorithms on lists:
+
+```cpp
+// reverse the list
+using reversed = brigand::reverse<my_list>::type;
+
+// transform into a list of pointers
+template <typename T> using make_ptr = T *;
+using my_ptr_list = brigand::transform<make_ptr, my_list>;
+```
+
+And you can transform your list into tuples or variants:
+
+```cpp
+brigand::as_tuple<my_list>::type my_tuple;
+brigand::as_variant<my_list>::type my_variant;
+```
+
+One more thing, brigand also comes up with maps:
+
+```
+using my_map = brigand::map<
+    brigand::pair<bool, char>, 
+    brigand::pair<int, bool>>;
+
+using lookup_result = brigand::at<my_map, bool>;
+
+# Reference
+
+## Adapters
+
+ * as_pair
+ * as_tuple
+ * as_variant
+
+## Algorithms
+
+ * apply
+ * count
+ * find
+ * fold
+ * for_each
+ * for_each_args
+ * reverse
+ * transform
+
+## Functions
+
+ * and
+ * complement
+ * divides
+ * equal_to
+ * greater
+ * greater_equal
+ * identity
+ * less
+ * less_equal
+ * max
+ * min
+ * minus
+ * modulo
+ * negate
+ * next
+ * not
+ * not_equal_to
+ * or
+ * plus
+ * prev
+ * times
+ * xor
+
+## Sequences
+
+ * append
+ * at
+ * back
+ * front
+ * last_element
+ * list
+ * map
+ * pair
+ * size
+
+## Types
+ 
+ * bool
+ * integer
+ * no_such_type
