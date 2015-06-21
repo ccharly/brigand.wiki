@@ -1,0 +1,1 @@
+[[https://github.com/edouarda/brigand/wiki]]
