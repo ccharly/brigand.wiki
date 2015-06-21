@@ -2,12 +2,15 @@
 
 Brigand is a light-weight, fully fonctional, instant-compile time C++ 11 meta-programming library.
 
+# License
+
+Brigand is copyright Edouard Alligand and Joel Falcou and distributed under the [Boost Software License version 1.0](http://boost.org/LICENSE_1_0.txt).
+
 # Objectives
 
  * Simple, focused and powerful
  * Support a wide range of compilers and platforms, including the two latest release of Visual Studio
  * Instant-compilation, no more excuse for getting an espresso!
-
 # Primer
 
 It all starts with a list:
@@ -61,6 +64,7 @@ using my_map = brigand::map<
     brigand::pair<int, bool>>;
 
 using lookup_result = brigand::at<my_map, bool>;
+```
 
 # Reference
 
