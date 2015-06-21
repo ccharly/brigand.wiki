@@ -1,5 +1,3 @@
-# Primer
-
 It all starts with a list:
 
 ```cpp
