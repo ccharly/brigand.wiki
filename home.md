@@ -12,6 +12,10 @@ Brigand is copyright Edouard Alligand and Joel Falcou and distributed under the 
  * Support a wide range of compilers and platforms, including the two latest release of Visual Studio
  * Instant-compilation, no more excuse for getting an espresso!
 
+# Reference
+
+For more informatio, read the full [[reference documentation]].
+
 # History
 
 Brigand was born out of the need to replace the venerable, but aging, [Boost.MPL](http://www.boost.org/doc/libs/1_58_0/libs/mpl/doc/) in [quasardb](https://www.quasardb.net).
