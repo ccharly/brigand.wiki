@@ -9,6 +9,10 @@ struct as_pair;
 
 Transforms a sequence of two elements into a std::pair.
 
+# When to use
+
+Use this adapter when you want to adapt your sequence to an `std::pair`, for example because you are using a function that requires an `std::pair` as an argument.
+
 # Header
 
 ```cpp
