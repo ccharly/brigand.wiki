@@ -14,7 +14,7 @@ Brigand is copyright Edouard Alligand and Joel Falcou and distributed under the 
 
 # Reference
 
-For more informatio, read the full [[reference documentation]].
+For further information, read the full [reference documentation](Reference).
 
 # History
 
