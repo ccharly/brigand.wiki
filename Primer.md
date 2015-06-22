@@ -10,13 +10,11 @@ Let's append a type to that list:
 using new_list = brigand::push_back<my_list, bool>;
 ```
 
->Note that in meta-programming every operation creates a new, different type. You cannot write something like
+>Note that in meta-programming, as the type resulting from the push back is *different* (and incompatible) with the type before the push back, every operation creates a new, different type. You cannot write something like
 >
 >```cpp
 >using my_list = brigand::push_back<my_list, bool>;
 >```
-
-Because the type resulting from the push back is *different* (and incompatible) with the type before the push back.
 
 You can get the size of the list
 
@@ -27,7 +25,7 @@ What is more interesting is that you can apply algorithms on lists:
 
 ```cpp
 // reverse the list
-using reversed = brigand::reverse<my_list>::type;
+using reversed = brigand::reverse<my_list>;
 
 // transform into a list of pointers
 template <typename T> using make_ptr = T *;
@@ -37,8 +35,8 @@ using my_ptr_list = brigand::transform<make_ptr, my_list>;
 And you can transform your list into tuples or variants:
 
 ```cpp
-brigand::as_tuple<my_list>::type my_tuple;
-brigand::as_variant<my_list>::type my_variant;
+brigand::as_tuple<my_list>   my_tuple;
+brigand::as_variant<my_list> my_variant;
 ```
 
 One more thing, brigand also comes up with maps:
