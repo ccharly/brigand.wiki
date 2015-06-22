@@ -1,6 +1,6 @@
 # Adapters
 
- * as_pair
+ * [[as_pair]]
  * as_tuple
  * as_variant
 
