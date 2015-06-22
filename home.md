@@ -12,7 +12,7 @@ Brigand is copyright Edouard Alligand and Joel Falcou and distributed under the 
  * Support a wide range of compilers and platforms, including the two latest release of Visual Studio
  * Instant-compilation, no more excuse for getting an espresso!
 
-# Reference
+# Full reference documentation
 
 For further information, read the full [reference documentation](Reference).
 
