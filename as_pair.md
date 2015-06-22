@@ -31,7 +31,8 @@ using the_list = brigand::list<int, char>;
 // any sequence of two elements is accepted by as_pair
 using the_pair = brigand::as_pair<the_list>;
 
-static_assert(std::is_same<pair, std::pair<int, char>>::value, "identical types");
+// equivalent of writing std::pair<int, char>
+the_pair p;
 ```
 
 # See also
