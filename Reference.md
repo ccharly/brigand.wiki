@@ -50,7 +50,7 @@
  * list
  * map
  * pair
- * size
+ * [[size]]
 
 # Types
 
