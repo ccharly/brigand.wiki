@@ -11,7 +11,7 @@ Transforms a sequence into an `std::tuple`.
 
 # When to use
 
-Brigand collection can only hold types, to be able to work with values, you need to build object such as tuples. 
+Brigand collection can only hold types, to be able to work with values, you need to build object such as tuples.
 
 # Header
 
@@ -32,7 +32,7 @@ Brigand collection can only hold types, to be able to work with values, you need
 #include <brigand/sequences/list.hpp>
 
 using the_list = brigand::list<int, char, bool>;
-using the_tuple = brigand::as_pair<the_list>;
+using the_tuple = brigand::as_tuple<the_list>;
 
 // equivalent of writing std::tuple<int, char, bool>
 the_tuple t;
