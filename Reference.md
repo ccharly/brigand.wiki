@@ -2,7 +2,7 @@
 
  * [[as_pair]]
  * [[as_tuple]]
- * as_variant
+ * [[as_variant]]
 
 # Algorithms
 
@@ -53,7 +53,7 @@
  * size
 
 # Types
- 
+
  * bool
  * integer
  * no_such_type
