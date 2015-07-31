@@ -25,3 +25,9 @@ Because we may not have on all platforms a compiler capable of supporting [Hana]
 Joel told me that, at [Numscale](http://www.numscale.com/), they had exactly the same problem than us and Brigand was born.
 
 Quel canaillou ce brigand.
+
+# Contributors
+
+We'd like to thank the following contributors:
+
+ * Jonathan Poelen
