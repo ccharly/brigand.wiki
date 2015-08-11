@@ -16,6 +16,12 @@ Brigand is copyright Edouard Alligand and Joel Falcou and distributed under the 
 
 For further information, read the full [reference documentation](Reference).
 
+# Supported compilers
+
+ * clang 3.4 and upward
+ * GCC 4.8 and upward
+ * Visual Studio 2013 Update 4 and upward
+
 # History
 
 Brigand was born out of the need to replace the venerable, but aging, [Boost.MPL](http://www.boost.org/doc/libs/1_58_0/libs/mpl/doc/) in [quasardb](https://www.quasardb.net).
