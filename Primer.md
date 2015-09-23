@@ -28,9 +28,10 @@ What is more interesting is that you can apply algorithms on lists:
 using reversed = brigand::reverse<my_list>;
 
 // transform into a list of pointers
-template <typename T> using make_ptr = T *;
-using my_ptr_list = brigand::transform<make_ptr, my_list>;
+using my_ptr_list = brigand::transform<std::add_pointer<brigand::_1>, my_list>;
 ```
+
+>Note the use of a MPL style palceholders (brigand::_1) to describe the transformation fucntor
 
 And you can transform your list into tuples or variants:
 
