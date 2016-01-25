@@ -31,7 +31,7 @@ using reversed = brigand::reverse<my_list>;
 using my_ptr_list = brigand::transform<std::add_pointer<brigand::_1>, my_list>;
 ```
 
->Note the use of a MPL style palceholders (brigand::_1) to describe the transformation functor
+>Note the use of a MPL style placeholders (brigand::_1) to describe the transformation functor
 
 And you can transform your list into tuples or variants:
 
