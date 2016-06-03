@@ -1,6 +1,7 @@
 
 # Adapted
 
+ * [as_list](adapted.as_list)
  * [fusion](adapted.fusion)
  * [integral_list](adapted.integral_list)
  * [list](adapted.list)
